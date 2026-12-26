@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="mbg" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#9E1B1E" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#160B09"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="#160B09"/>
+  <rect width="600" height="600" fill="url(#mbg)"/>
+  <rect x="20" y="20" width="560" height="560" rx="16" fill="none" stroke="#E5B44B" stroke-opacity="0.45" stroke-width="2"/>
+  
+      <path d="M395 220 C455 220 455 360 395 360" fill="none" stroke="#F4E6C8" stroke-width="18" stroke-linecap="round"/>
+      <rect x="185" y="175" width="215" height="245" rx="18" fill="#F4E6C8" stroke="#E5B44B" stroke-width="4"/>
+      <rect x="210" y="235" width="165" height="110" rx="6" fill="#7B1113"/>
+      <text x="292" y="285" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#F5C451">INTERVAL</text>
+      <text x="292" y="315" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#F4E6C8" letter-spacing="2">CHAI & CODE</text>
+    
+  <text x="300" y="510" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#F4E6C8">INTERVAL CHAI MUG</text>
+  <text x="300" y="542" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#F5C451" letter-spacing="2">ABHISARGA '27 • ₹299</text>
+</svg>

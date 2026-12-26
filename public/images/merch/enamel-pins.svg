@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="mbg" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#B8860B" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#160B09"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="#160B09"/>
+  <rect width="600" height="600" fill="url(#mbg)"/>
+  <rect x="20" y="20" width="560" height="560" rx="16" fill="none" stroke="#E5B44B" stroke-opacity="0.45" stroke-width="2"/>
+  
+      <rect x="145" y="185" width="150" height="100" rx="10" fill="#E5B44B" stroke="#F4E6C8" stroke-width="3"/>
+      <circle cx="190" cy="235" r="18" fill="#160B09"/>
+      <circle cx="250" cy="235" r="18" fill="#160B09"/>
+      <rect x="315" y="175" width="135" height="115" rx="8" fill="#7B1113" stroke="#F5C451" stroke-width="3"/>
+      <line x1="315" y1="205" x2="450" y2="205" stroke="#F5C451" stroke-width="4"/>
+      <circle cx="300" cy="360" r="56" fill="#231410" stroke="#F5C451" stroke-width="4"/>
+      <circle cx="300" cy="360" r="14" fill="#F5C451"/>
+    
+  <text x="300" y="510" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#F4E6C8">MIXTAPE & CLAPPER PINS</text>
+  <text x="300" y="542" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#F5C451" letter-spacing="2">ABHISARGA '27 • ₹249</text>
+</svg>

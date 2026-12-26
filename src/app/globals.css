@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-cinema: #160b09;
+  --bg-velvet: #4a090b;
+  --parchment: #f4e6c8;
+  --gold: #e5b44b;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #160b09;
+  color: #f4e6c8;
+}
+
+body {
+  background-color: #160b09;
+  color: #f4e6c8;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom subtle film-grain overlay (pure CSS, zero layout cost) */
+.film-grain-overlay {
+  background-image: radial-gradient(rgba(244, 230, 200, 0.045) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Vintage Parchment Paper Surface */
+.parchment-surface {
+  background: linear-gradient(155deg, #f8ecd2 0%, #ead5ad 52%, #dfc28e 100%);
+  color: #231410;
+  box-shadow:
+    inset 0 0 40px rgba(123, 17, 19, 0.12),
+    0 20px 45px rgba(0, 0, 0, 0.45);
+}
+
+/* Marquee Glowing Bulbs Frame */
+.marquee-frame {
+  background: linear-gradient(180deg, #8f1619 0%, #5c0a0c 100%);
+  border: 2px solid #e5b44b;
+  box-shadow:
+    0 0 24px rgba(229, 180, 75, 0.25),
+    inset 0 0 18px rgba(0, 0, 0, 0.5);
+}
+
+/* Perforated 35mm Filmstrip Border */
+.filmstrip-edge {
+  background-image: repeating-linear-gradient(
+    to right,
+    #120706 0px,
+    #120706 10px,
+    #f4e6c8 10px,
+    #f4e6c8 22px,
+    #120706 22px,
+    #120706 34px
+  );
+}
+
+/* Perforated Ticket Stub Notches */
+.ticket-notch {
+  position: relative;
+}
+.ticket-notch::before,
+.ticket-notch::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background-color: #160b09;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+.ticket-notch::before {
+  left: -10px;
+}
+.ticket-notch::after {
+  right: -10px;
+}
+
+/* Marquee Infinite Scroll Pause on Hover */
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+}
+::-webkit-scrollbar-track {
+  background: #160b09;
+}
+::-webkit-scrollbar-thumb {
+  background: #7b1113;
+  border-radius: 9999px;
+  border: 1px solid #e5b44b;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9e1b1e;
+}

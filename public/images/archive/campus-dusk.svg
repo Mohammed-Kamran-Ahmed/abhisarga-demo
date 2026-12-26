@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2A0B0D"/>
+      <stop offset="100%" stop-color="#160B09"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="50%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#F5C451" stop-opacity="0.35"/>
+      <stop offset="65%" stop-color="#7B1113" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#160B09" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="perfs" width="40" height="24" patternUnits="userSpaceOnUse">
+      <rect x="10" y="6" width="18" height="12" rx="2" fill="#F4E6C8" fill-opacity="0.85"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg)"/>
+  <rect width="800" height="560" fill="url(#spot)"/>
+  <!-- Top & bottom 35mm film strips -->
+  <rect x="0" y="0" width="800" height="30" fill="#120706"/>
+  <rect x="0" y="3" width="800" height="24" fill="url(#perfs)"/>
+  <rect x="0" y="530" width="800" height="30" fill="#120706"/>
+  <rect x="0" y="533" width="800" height="24" fill="url(#perfs)"/>
+  <!-- Ornamental inner frame -->
+  <rect x="24" y="42" width="752" height="476" rx="10" fill="none" stroke="#E5B44B" stroke-width="2.5" stroke-opacity="0.7"/>
+  <rect x="32" y="50" width="736" height="460" rx="6" fill="none" stroke="#F4E6C8" stroke-width="1" stroke-opacity="0.25"/>
+  
+      <rect x="110" y="185" width="580" height="190" rx="4" fill="#E5B44B" fill-opacity="0.18" stroke="#F5C451" stroke-width="2"/>
+      <rect x="110" y="175" width="580" height="24" fill="#7B1113"/>
+      <text x="145" y="192" font-family="system-ui, sans-serif" font-size="13" font-weight="bold" fill="#F4E6C8" letter-spacing="2">IIIT SRI CITY</text>
+      <rect x="135" y="218" width="34" height="28" rx="2" fill="#F5C451" fill-opacity="0.65"/><rect x="135" y="264" width="34" height="28" rx="2" fill="#EAD5AD" fill-opacity="0.65"/><rect x="135" y="310" width="34" height="28" rx="2" fill="#F5C451" fill-opacity="0.65"/><rect x="189" y="218" width="34" height="28" rx="2" fill="#EAD5AD" fill-opacity="0.65"/><rect x="189" y="264" width="34" height="28" rx="2" fill="#F5C451" fill-opacity="0.65"/><rect x="189" y="310" width="34" height="28" rx="2" fill="#EAD5AD" fill-opacity="0.65"/><rect x="243" y="218" width="34" height="28" rx="2" fill="#F5C451" fill-opacity="0.65"/><rect x="243" y="264" width="34" height="28" rx="2" fill="#EAD5AD" fill-opacity="0.65"/><rect x="243" y="310" width="34" height="28" rx="2" fill="#F5C451" fill-opacity="0.65"/><rect x="297" y="218" width="34" height="28" rx="2" fill="#EAD5AD" fill-opacity="0.65"/><rect x="297" y="264" width="34" height="28" rx="2" fill="#F5C451" fill-opacity="0.65"/><rect x="297" y="310" width="34" height="28" rx="2" fill="#EAD5AD" fill-opacity="0.65"/><rect x="351" y="218" width="34" height="28" rx="2" fill="#F5C451" fill-opacity="0.65"/><rect x="351" y="264" width="34" height="28" rx="2" fill="#EAD5AD" fill-opacity="0.65"/><rect x="351" y="310" width="34" height="28" rx="2" fill="#F5C451" fill-opacity="0.65"/><rect x="405" y="218" width="34" height="28" rx="2" fill="#EAD5AD" fill-opacity="0.65"/><rect x="405" y="264" width="34" height="28" rx="2" fill="#F5C451" fill-opacity="0.65"/><rect x="405" y="310" width="34" height="28" rx="2" fill="#EAD5AD" fill-opacity="0.65"/><rect x="459" y="218" width="34" height="28" rx="2" fill="#F5C451" fill-opacity="0.65"/><rect x="459" y="264" width="34" height="28" rx="2" fill="#EAD5AD" fill-opacity="0.65"/><rect x="459" y="310" width="34" height="28" rx="2" fill="#F5C451" fill-opacity="0.65"/><rect x="513" y="218" width="34" height="28" rx="2" fill="#EAD5AD" fill-opacity="0.65"/><rect x="513" y="264" width="34" height="28" rx="2" fill="#F5C451" fill-opacity="0.65"/><rect x="513" y="310" width="34" height="28" rx="2" fill="#EAD5AD" fill-opacity="0.65"/><rect x="567" y="218" width="34" height="28" rx="2" fill="#F5C451" fill-opacity="0.65"/><rect x="567" y="264" width="34" height="28" rx="2" fill="#EAD5AD" fill-opacity="0.65"/><rect x="567" y="310" width="34" height="28" rx="2" fill="#F5C451" fill-opacity="0.65"/><rect x="621" y="218" width="34" height="28" rx="2" fill="#EAD5AD" fill-opacity="0.65"/><rect x="621" y="264" width="34" height="28" rx="2" fill="#F5C451" fill-opacity="0.65"/><rect x="621" y="310" width="34" height="28" rx="2" fill="#EAD5AD" fill-opacity="0.65"/>
+      <!-- Palm silhouettes -->
+      <rect x="160" y="325" width="10" height="105" fill="#160B09"/>
+      <circle cx="165" cy="322" r="28" fill="#2A4A2E" fill-opacity="0.8"/>
+      <rect x="620" y="325" width="10" height="105" fill="#160B09"/>
+      <circle cx="625" cy="322" r="28" fill="#2A4A2E" fill-opacity="0.8"/>
+    
+  <!-- Bottom Retro Banner -->
+  <rect x="44" y="438" width="712" height="60" rx="6" fill="#160B09" fill-opacity="0.82" stroke="#E5B44B" stroke-width="1.5"/>
+  <text x="64" y="466" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#F5C451" letter-spacing="1.5">IIIT SRI CITY • ACADEMIC BLOCK</text>
+  <text x="64" y="487" font-family="system-ui, sans-serif" font-size="13" fill="#EAD5AD" letter-spacing="2">INSTITUTE OF NATIONAL IMPORTANCE • ANDHRA PRADESH</text>
+</svg>

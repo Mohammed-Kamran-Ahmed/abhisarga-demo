@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2A0B0D"/>
+      <stop offset="100%" stop-color="#160B09"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="50%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#F5C451" stop-opacity="0.35"/>
+      <stop offset="65%" stop-color="#7B1113" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#160B09" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="perfs" width="40" height="24" patternUnits="userSpaceOnUse">
+      <rect x="10" y="6" width="18" height="12" rx="2" fill="#F4E6C8" fill-opacity="0.85"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="560" fill="url(#bg)"/>
+  <rect width="800" height="560" fill="url(#spot)"/>
+  <!-- Top & bottom 35mm film strips -->
+  <rect x="0" y="0" width="800" height="30" fill="#120706"/>
+  <rect x="0" y="3" width="800" height="24" fill="url(#perfs)"/>
+  <rect x="0" y="530" width="800" height="30" fill="#120706"/>
+  <rect x="0" y="533" width="800" height="24" fill="url(#perfs)"/>
+  <!-- Ornamental inner frame -->
+  <rect x="24" y="42" width="752" height="476" rx="10" fill="none" stroke="#E5B44B" stroke-width="2.5" stroke-opacity="0.7"/>
+  <rect x="32" y="50" width="736" height="460" rx="6" fill="none" stroke="#F4E6C8" stroke-width="1" stroke-opacity="0.25"/>
+  
+      <rect x="260" y="95" width="280" height="90" rx="12" fill="#7B1113" stroke="#F5C451" stroke-width="3"/>
+      <text x="400" y="136" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#F4E6C8">GUEST TALKS</text>
+      <text x="400" y="162" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#F5C451" letter-spacing="3">ABHISARGA SPEAKER SERIES</text>
+      
+        <circle cx="185" cy="305" r="42" fill="#231410" stroke="#E5B44B" stroke-width="2.5"/>
+        <circle cx="185" cy="295" r="13" fill="#F4E6C8"/>
+        <path d="M163 331 Q185 309 207 331" fill="#F5C451"/>
+      
+        <circle cx="292" cy="305" r="42" fill="#231410" stroke="#E5B44B" stroke-width="2.5"/>
+        <circle cx="292" cy="295" r="13" fill="#F4E6C8"/>
+        <path d="M270 331 Q292 309 314 331" fill="#F5C451"/>
+      
+        <circle cx="400" cy="275" r="42" fill="#231410" stroke="#E5B44B" stroke-width="2.5"/>
+        <circle cx="400" cy="265" r="13" fill="#F4E6C8"/>
+        <path d="M378 301 Q400 279 422 301" fill="#F5C451"/>
+      
+        <circle cx="508" cy="305" r="42" fill="#231410" stroke="#E5B44B" stroke-width="2.5"/>
+        <circle cx="508" cy="295" r="13" fill="#F4E6C8"/>
+        <path d="M486 331 Q508 309 530 331" fill="#F5C451"/>
+      
+        <circle cx="615" cy="305" r="42" fill="#231410" stroke="#E5B44B" stroke-width="2.5"/>
+        <circle cx="615" cy="295" r="13" fill="#F4E6C8"/>
+        <path d="M593 331 Q615 309 637 331" fill="#F5C451"/>
+      
+    
+  <!-- Bottom Retro Banner -->
+  <rect x="44" y="438" width="712" height="60" rx="6" fill="#160B09" fill-opacity="0.82" stroke="#E5B44B" stroke-width="1.5"/>
+  <text x="64" y="466" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#F5C451" letter-spacing="1.5">GUEST TALKS • VISIONARY SPEAKERS</text>
+  <text x="64" y="487" font-family="system-ui, sans-serif" font-size="13" fill="#EAD5AD" letter-spacing="2">IISER TIRUPATI • ISRO SHAR • STATION S • TABHI</text>
+</svg>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="mbg" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#7B1113" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#160B09"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="#160B09"/>
+  <rect width="600" height="600" fill="url(#mbg)"/>
+  <rect x="20" y="20" width="560" height="560" rx="16" fill="none" stroke="#E5B44B" stroke-opacity="0.45" stroke-width="2"/>
+  
+      <path d="M180 140 L240 120 Q300 150 360 120 L420 140 L470 220 L410 250 L395 215 L395 440 L205 440 L205 215 L190 250 L130 220 Z" fill="#7B1113" stroke="#E5B44B" stroke-width="3"/>
+      <rect x="235" y="205" width="130" height="90" rx="6" fill="#F4E6C8" stroke="#E5B44B" stroke-width="2"/>
+      <text x="300" y="242" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#7B1113">ABHISARGA</text>
+      <text x="300" y="266" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" fill="#160B09">RETRO CINEMA '27</text>
+    
+  <text x="300" y="510" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#F4E6C8">FIRST DAY FIRST SHOW TEE</text>
+  <text x="300" y="542" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#F5C451" letter-spacing="2">ABHISARGA '27 • ₹549</text>
+</svg>
